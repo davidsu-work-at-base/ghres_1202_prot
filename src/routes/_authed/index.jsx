@@ -50,7 +50,7 @@ export default function TasksPage() {
         <div className="flex items-start justify-between gap-4">
           <div className="flex items-center gap-3">
             <h1 className="font-display text-[clamp(2.1rem,7vw,2.5rem)] font-semibold leading-none tracking-[-0.03em] text-[#18181B]">
-              My Tasks
+              GitHub Tasks
             </h1>
             {!loading && (
               <span className="mt-1 rounded-full bg-[#EFF6FF] px-2.5 py-1 text-[12px] font-medium text-[#2563EB]">
